@@ -1,0 +1,526 @@
+{
+  "@context": "https://opencollections.org/schema/collection/2.0/context.jsonld",
+  "@id": "urn:uuid:10bec629-1708-861c-9b40-b738846ee93b",
+  "@type": "Collection",
+  "name": "Collectie Raadhuis",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 11",
+      "url": "https://hhkap.collectiebank.nl/fns6puau25cevsfbzkcqajoyry",
+      "@id": "urn:uuid:8555c122-d55d-8ed9-9a30-caccc09f7322",
+      "description": "Dit is de Hoge Naarderweg nummer 11, vanaf de 's-Gravelandseweg links en tussen het Melkpad en de Witten Hullweg dat later Dudokpark ging heten. H. van Houten was bloemist en zat hier al in 1882 of eerder, na 1904 is hij verhuist naar de Koninginneweg. Dit is grond waar in 1936 de AVRO studio op werd gebouwd. de foto is gemaakt rond 1900 maar zal eerder daarvoor dan daarna zijn gemaakt.",
+      "startDate": "1900",
+      "endDate": "1936",
+      "temporalCoverage": "1936",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227903,
+          "longitude": 5.168552
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/6c/NL-HvsHHKAP-002508_c400b.jpg?1",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ae/NL-HvsHHKAP-002508_e3efe.jpg?1",
+        "provider": {
+          "@type": "Thing",
+          "name": "Ed van Mensch"
+        },
+        "rights": "www.albertusperk.nl",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 11",
+      "url": "https://hhkap.collectiebank.nl/6uxg5wfkywr6oaut5dm5d5swde",
+      "@id": "urn:uuid:77650fc0-bc19-800d-bd05-5fdbd06dfa16",
+      "description": "Hoge Naarderweg tegenover Dudokpark in 2013. Dudokpark medisch centrum. Kijkrichting noordwest",
+      "startDate": "2013",
+      "temporalCoverage": "2013",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228149,
+          "longitude": 5.168267
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/04/NL-HvsHHKAP-014070_434ea.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/e7/NL-HvsHHKAP-014070_7cd2f.jpg",
+        "creator": {
+          "@type": "Thing",
+          "name": "Sander Koopman"
+        },
+        "provider": {
+          "@type": "Thing",
+          "name": "Sander Koopman"
+        },
+        "rights": "www.albertusperk.nl",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Enghweg 19",
+      "url": "https://hhkap.collectiebank.nl/zxu3aoow2meyacv74hhg7aeviy",
+      "@id": "urn:uuid:55f38b50-dc4c-8f81-b366-19cfcf81b00c",
+      "description": "Oude Enghweg richting Melkpad. Foto vanaf de Witten Hullweg; rechts het gebouw van \"de Vereeniging\" op nummer 19. De torenspits van de Grote Kerk steekt nog net boven de bomen uit.",
+      "startDate": "1910",
+      "temporalCoverage": "1910",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228072,
+          "longitude": 5.170589
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/a0/NL-HvsHHKAP-002482_0a9cb.jpg?1",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/66/NL-HvsHHKAP-002482_687a9.jpg?1",
+        "creator": {
+          "@type": "Thing",
+          "name": "P.J. Siewers"
+        },
+        "provider": {
+          "@type": "Thing",
+          "name": "Ed van Mensch"
+        },
+        "rights": "www.albertusperk.nl",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Witten Hullweg",
+      "url": "https://hhkap.collectiebank.nl/pkw57imsr2iej4h3qf3i4fujpm",
+      "@id": "urn:uuid:f50fd2b8-ed66-8f41-8437-34a3ecb5c6ec",
+      "description": "De oostzijde van villa Witten Hull vanaf de Oude Enghweg. Deze villa is in 1928 afgebroken om plaats te maken voor het nieuwe raadhuis van Dudok.",
+      "startDate": "1890",
+      "endDate": "1928",
+      "temporalCoverage": "1890/1928",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.229326,
+          "longitude": 5.169537
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/e2/NL-HvsHHKAP-009014_2f55d.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ee/NL-HvsHHKAP-009014_ee784.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dudokpark 10",
+      "url": "https://hhkap.collectiebank.nl/fhq4m2vj2xvsmjszv6hd2rxpfm",
+      "@id": "urn:uuid:34783fe5-7e23-87eb-905c-c73fa1ef49f8",
+      "description": "Villa De Kindertuin (voorheen gelegen aan de Witten Hullweg 10, nu Dudokpark 10 in Hilversum) is een historische Jugendstil-villa die bekendstaat als de eerste particuliere fröbelschool van Hilversum",
+      "startDate": "1905",
+      "temporalCoverage": "1905",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228406,
+          "longitude": 5.170302
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/68/NL-HvsHHKAP-001079_8f189.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/98/NL-HvsHHKAP-001079_833b6.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Koninginneweg 31",
+      "url": "https://hhkap.collectiebank.nl/n7yhjlnlv7fxivjvpmvqpqc4nm",
+      "@id": "urn:uuid:f423e6c2-fedf-8bf9-9a4a-7c637c43e5d4",
+      "description": "De Koninginneweg 31 in 1980. Bij de hoek Oude Enghweg",
+      "startDate": "1909",
+      "temporalCoverage": "1909",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.229854,
+          "longitude": 5.171245
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/cc/NL-HvsHHKAP-010856_c2a64.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/08/NL-HvsHHKAP-010856_8815a.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Enghweg 46d",
+      "url": "https://hhkap.collectiebank.nl/r7bvgghzczk6svxdvo5spsl2sy",
+      "@id": "urn:uuid:b6d041ed-63d1-8949-b5ff-23e718e085f1",
+      "description": "Oude Enghweg - 1905 - in het midden het huis van Notaris Perk aan de 's-Gravelandseweg, gezien vanuit de Oude Enghweg - links Minister Hartsenlaan",
+      "startDate": "1905",
+      "temporalCoverage": "1905",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226407,
+          "longitude": 5.17075
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/06/NL-HvsHHKAP-009594_6e50f.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/b3/NL-HvsHHKAP-009594_373a9.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Engweg 04",
+      "url": "https://hhkap.collectiebank.nl/eoqxluqlz6opltnik2onopxso4",
+      "@id": "urn:uuid:dacb59b4-4ce8-87f7-b674-cef6647ec403",
+      "description": "Aan de Oude Engweg (Oude Enghweg) 4 in Hilversum stond villa Sole-Mio, die vanaf 1928 door de AVRO werd gehuurd en gebruikt als studio (onder meer voor kamermuziek).",
+      "startDate": "1928",
+      "temporalCoverage": "1928/1936",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227147,
+          "longitude": 5.171169
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/db/NL-HvsHHKAP-009220_b5bdd.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/28/NL-HvsHHKAP-009220_828d7.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Engweg 25",
+      "url": "https://hhkap.collectiebank.nl/537ferkttfbboqklm7tdjnai3e",
+      "@id": "urn:uuid:0a3fb910-89a8-8792-8497-51d1f7545668",
+      "description": "Oude Engweg 40-38 in 1984. De villa's is gebouwd in 1905",
+      "startDate": "1905",
+      "temporalCoverage": "1905/1984",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.229543,
+          "longitude": 5.171909
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ab/NL-HvsHHKAP-009222_b6889.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/24/NL-HvsHHKAP-009222_47222.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Engweg 21",
+      "url": "https://hhkap.collectiebank.nl/gnwi2rnansxgiz7i5bmtqkgqmq",
+      "@id": "urn:uuid:48e43693-ad0b-8b4f-a1f7-dfe996af5a0c",
+      "description": "Oude Engweg 21 in 1982 - villa Op den Hull",
+      "startDate": "1902",
+      "temporalCoverage": "1902",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228889,
+          "longitude": 5.170746
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/dc/NL-HvsHHKAP-009017_c823f.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/dd/NL-HvsHHKAP-009017_d5296.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 7",
+      "url": "https://hhkap.collectiebank.nl/b4s64b7tcwyaqiuizmjt6b4awa",
+      "@id": "urn:uuid:c1ad66f2-77f1-8d08-82bd-dd5071ac234f",
+      "description": "Hoge Naarderweg 7 in 1995",
+      "startDate": "1933",
+      "temporalCoverage": "1933/1995",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228667,
+          "longitude": 5.168309
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/a9/NL-HvsHHKAP-014079_9abce.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/13/NL-HvsHHKAP-014079_34db5.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Archief Gooi en Vechtstreek"
+        },
+        "rights": "archiefgooienvechtstreek.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 8",
+      "url": "https://hhkap.collectiebank.nl/bjojcgl3sfkfxzacfcoggxpvlq",
+      "@id": "urn:uuid:6e6c28a4-a0ec-89c1-ba5a-35224a06d09e",
+      "description": "Hoge Naarderweg 8 hoek Melkpad, hier staat (nog steeds) het huis waar in 1925 Professor Gunning in woonde. Kijkrichting 's-Gravelandseweg. Prof. dr. Jan Gunning (1858 - 1940) was een groot voorvechter voor het onderwijs zoals we dat tot op heden kennen. Hij was mede oprichter van de onderwijsraad en schreef diverse onderwijs gerelateerde pedagogische werken die vandaag nog steeds worden toegepast.",
+      "startDate": "1882",
+      "temporalCoverage": "1882",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227169,
+          "longitude": 5.169657
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/15/NL-HvsHHKAP-001263_511a2.jpg?1",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/7b/NL-HvsHHKAP-001263_ba7d8.jpg?1",
+        "provider": {
+          "@type": "Thing",
+          "name": "Ed van Mensch"
+        },
+        "rights": "www.albertusperk.nl",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 9",
+      "url": "https://hhkap.collectiebank.nl/wez6j5k5h5ehjtx6fgtflv2dpm",
+      "@id": "urn:uuid:54046e3e-7aa4-8fbf-98ea-1dfa1f0454a6",
+      "description": "Een woning aan de Hoge Naarderweg 9 in 1979",
+      "startDate": "1954",
+      "temporalCoverage": "1954",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228734,
+          "longitude": 5.168128
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/a0/NL-HvsHHKAP-014165_0049c.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/54/NL-HvsHHKAP-014165_4ca04.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Archief Gooi en Vechtstreek"
+        },
+        "rights": "archiefgooienvechtstreek.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 9 t/m 17",
+      "url": "https://hhkap.collectiebank.nl/hqssugo6zvgmpqpse7idcltfzy",
+      "@id": "urn:uuid:a2119dbf-ea14-87fa-9125-ed1e9dd9003a",
+      "description": "Hoge Naarderweg 9 tot en met 17. Dit waren molenaarshuisjes die behoorden bij molen De Ruyter. Deze woningen zijn in 1905 afgebroken",
+      "endDate": "1905",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228734,
+          "longitude": 5.168128
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/86/NL-HvsHHKAP-001267_62410.jpg?1",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/6a/NL-HvsHHKAP-001267_a0b09.jpg?1",
+        "provider": {
+          "@type": "Thing",
+          "name": "Ed van Mensch"
+        },
+        "rights": "www.albertusperk.nl",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hoge Naarderweg 10",
+      "url": "https://hhkap.collectiebank.nl/ev7dxoko5zmepikrmk6tlatode",
+      "@id": "urn:uuid:7e5ad915-1688-83fb-901f-a329cd9315a5",
+      "description": "Hoge Naarderweg huisnr(s) 10 in 1968. hoek Melkpad, en helaas gesloopt.",
+      "endDate": "1968",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227423,
+          "longitude": 5.168981
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/6d/NL-HvsHHKAP-014179_de5a8.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/5e/NL-HvsHHKAP-014179_eb470.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Archief Gooi en Vechtstreek"
+        },
+        "rights": "Archief Gooi en Vechtstreek",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Graaf Florislaan 2",
+      "url": "https://hhkap.collectiebank.nl/hjpgujoor7tjafpnc73td2bqhu",
+      "@id": "urn:uuid:c41d7fcf-cb35-83cd-87fb-a4bca874fbf8",
+      "description": "Woning aan de Graaf Florislaan 2 in 1981",
+      "startDate": "1898",
+      "temporalCoverage": "1898/1981",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.230898,
+          "longitude": 5.173655
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/37/NL-HvsHHKAP-013233_7018f.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/8e/NL-HvsHHKAP-013233_e63e4.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Archief Gooi en Vechtstreek"
+        },
+        "rights": "Archief Gooi en Vechtstreek",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Graaf Florislaan 25",
+      "url": "https://hhkap.collectiebank.nl/uq5pbys5rw2bbdgzpf5gzwytye",
+      "@id": "urn:uuid:0b24bf22-53a4-8470-bd9f-59877e548838",
+      "description": "Graaf Florislaan nummer 25 op de hoek van de Koninginneweg in 1976",
+      "startDate": "1898",
+      "endDate": "1979",
+      "temporalCoverage": "1898/1979",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.230257,
+          "longitude": 5.170318
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/8a/NL-HvsHHKAP-013229_ae847.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/1d/NL-HvsHHKAP-013229_de008.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Archief Gooi en Vechtstreek"
+        },
+        "rights": "Archief Gooi en Vechtstreek",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Graaf Florislaan 30a",
+      "url": "https://hhkap.collectiebank.nl/syoa6invq26qh5nelr3nlv26yu",
+      "@id": "urn:uuid:cd72dbfc-3217-8c76-9cad-0b09dc0e629f",
+      "description": "Graaf Florislaan 30a - De Politieschool in Villa Oudt Holland. De Nederlandse Model Politieschool. Rond 1930 was aan de Graaf Florislaan 30a de Nederlandse Model Politieschool (ook wel Modelpolitievakschool genoemd) gevestigd. Voor de Tweede Wereldoorlog organiseerden politiebonden hier lessen en examens, onder meer in strafrecht, voordat de overheid het politieonderwijs na de oorlog centraliseerde.",
+      "startDate": "1902",
+      "temporalCoverage": "1902",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.23108,
+          "longitude": 5.170924
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/17/NL-HvsHHKAP-001900_7b6ea.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ea/NL-HvsHHKAP-001900_aa29b.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "www.collectiehilversum.nl/",
+        "encodingFormat": "image/jpeg"
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Albertus Perk"
+  },
+  "inLanguage": "nl"
+}
