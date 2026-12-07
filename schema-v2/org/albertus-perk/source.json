@@ -1,3 +1,4 @@
+
 {
   "@context": "https://opencollections.org/schema/source/2.0/context.jsonld",
   "@id": "https://raw.githubusercontent.com/sunnywood2000/Albertus-Perk-HTM/main/source.json",
@@ -9,13 +10,12 @@
       "@type": "Collection",
       "name": "HHK.Albertus.Perk",
       "url": "./hhkap1/collection.json"
-    }
-  ],
-  "additionalProperty": [
+    },
     {
-      "@type": "PropertyValue",
-      "propertyID": "legacy.sourceMetadata",
-      "value": "{\"id\":\"\",\"organizationName\":\"Albertus Perk\",\"curatorName\":\"Bob Houthuyzen\",\"placeName\":\"Hilversum\",\"countryName\":\"The Netherlands\",\"countryCode\":\"NL\",\"title\":\"Example source\",\"collections\":[{\"id\":\"hhkapv1\",\"manifest\":\"./collection.json\"}]}"
+      "@id": "urn:uuid:10bec629-1708-861c-9b40-b738846ee93b",
+      "@type": "Collection",
+      "name": "Collectie Raadhuis",
+      "url": "./raadhuis/collectie-raadhuis.json"
     }
   ]
 }
