@@ -10,6 +10,10 @@
     {
       "id": "hhkapv1",
       "manifest": "./collection.json"
+    },
+    {
+      "id": "hhkapv2",
+      "manifest": "./collectie-raadhuis.json"
     }
   ]
 }
