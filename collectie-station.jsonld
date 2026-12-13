@@ -1,0 +1,347 @@
+{
+  "@context": "https://opencollections.org/schema/collection/2.0/context.jsonld",
+  "@id": "urn:uuid:10bec629-1708-861c-9b40-b738846ee93b",
+  "@type": "Collection",
+  "name": "Collectie Station",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein - paarden-taxi's",
+      "url": "https://hhkap.collectiebank.nl/yoxafuhj33spfpxrdux6tpm6zm",
+      "@id": "urn:uuid:237b718d-568d-8090-9da6-ba6b734cd711",
+      "description": "Het station van Hilversum in het najaar van 1940. Vanwege benzineschaarste werden er paarden-taxi's ingezet. Johan van Doornik had in Blaricum een kapperszaak op de hoek van Torenlaan en Huizerweg. In zijn vrije tijd was hij een verwoed amateurfotograaf en hij durfde het nogal aan om in de oorlog foto's te maken.",
+      "creator": {
+        "@type": "Thing",
+        "name": "Johan van Doornik"
+      },
+      "startDate": "1940",
+      "endDate": "1945",
+      "temporalCoverage": "1940/1945",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226851,
+          "longitude": 5.18046
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/db/NL-HvsHHKAP-014523_bd59c.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/da/NL-HvsHHKAP-014523_ae15b.jpg",
+        "creator": {
+          "@type": "Thing",
+          "name": "Johan van Doornik"
+        },
+        "provider": {
+          "@type": "Thing",
+          "name": "HHK Albertus Perk"
+        },
+        "rights": "HHK Albertus Perk",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein - Wilhelmina hotel",
+      "url": "https://hhkap.collectiebank.nl/nrmq5f45iaf5ssuxympjdqj3h4",
+      "@id": "urn:uuid:d06b8d07-3566-86d0-ba43-f1e7b81beab9",
+      "description": "Stationsplein, Wilhelmina hotel rechts rijwielstalling, links van Gend en Loos",
+      "startDate": "1874",
+      "endDate": "1972",
+      "temporalCoverage": "1874/1972",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.225756,
+          "longitude": 5.181549
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/c0/NL-HvsHHKAP-014360_0690b.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/7d/NL-HvsHHKAP-014360_d9df3.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein - 1963",
+      "url": "https://hhkap.collectiebank.nl/pkbfqzqappy4s5han4frdqzesq",
+      "@id": "urn:uuid:5401a392-3ed2-8f53-9963-185e6c6db9f0",
+      "description": "Stationsplein in 1963, met van Gend en Loos",
+      "startDate": "1874",
+      "endDate": "1990",
+      "temporalCoverage": "1874/1990",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226692,
+          "longitude": 5.180778
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/f3/NL-HvsHHKAP-013935_36c94.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/31/NL-HvsHHKAP-013935_1582e.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsstraat 1910",
+      "url": "https://hhkap.collectiebank.nl/xuukezkpinjuewa3l42a25xlge",
+      "@id": "urn:uuid:e55c6327-7c28-88e8-b55f-89cfe900d171",
+      "description": "Stationsstraat hoek Stationsplein in 1910. AI-gerestaureerde versie – Bewerkt met behulp van kunstmatige intelligentie. De afbeelding is gebaseerd op het oorspronkelijke historische fotografische document. Kleuren en details kunnen afwijken van de oorspronkelijke werkelijkheid.",
+      "startDate": "1910",
+      "temporalCoverage": "1910",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226682,
+          "longitude": 5.179074
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/0b/NL-HvsHHKAP-012525_bd881.png",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/12/NL-HvsHHKAP-012525_2b895.png",
+        "provider": {
+          "@type": "Thing",
+          "name": "HHK Albertus Perk"
+        },
+        "rights": "HHK Albertus Perk",
+        "encodingFormat": "image/png"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein 1874",
+      "url": "https://hhkap.collectiebank.nl/gj3cjmx27h4yayscghka4opwfe",
+      "@id": "urn:uuid:4cd0e3c7-5c9b-88fd-971f-7fb74b33d404",
+      "description": "Het Station in 1874",
+      "startDate": "1874",
+      "endDate": "1990",
+      "temporalCoverage": "1874/1990",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226832,
+          "longitude": 5.179975
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/03/NL-HvsHHKAP-012326_36363.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/6c/NL-HvsHHKAP-012326_c1603.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein Verkeershuis",
+      "url": "https://hhkap.collectiebank.nl/toiwiyw4ivxomrcakyi7cptvf4",
+      "@id": "urn:uuid:2e777415-a816-8f5d-a2bb-67d6294d099b",
+      "description": "Stationsplein in 1970 met Verkeershuis van architect Dudok hoek Stationsstraat",
+      "startDate": "1921",
+      "endDate": "1972",
+      "temporalCoverage": "1921/1972",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226992,
+          "longitude": 5.180262
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/01/NL-HvsHHKAP-012318_19446.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/78/NL-HvsHHKAP-012318_8d61f.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein 1980",
+      "url": "https://hhkap.collectiebank.nl/tecat7ph4ahjuiibrt4zkm5wg4",
+      "@id": "urn:uuid:5eb78f54-a0d7-88fb-8f75-c144e0b96768",
+      "description": "Stationsplein hoek Leeuwenstraat in 1980",
+      "startDate": "1874",
+      "endDate": "1980",
+      "temporalCoverage": "1874/1980",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226005,
+          "longitude": 5.17984
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/21/NL-HvsHHKAP-012319_13833.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/83/NL-HvsHHKAP-012319_3ca2d.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stationsplein GAK gebouw",
+      "url": "https://hhkap.collectiebank.nl/q3n7vrrsn2qxtom5475a3otho4",
+      "@id": "urn:uuid:44b08328-2873-873a-aaed-8d3a95389a20",
+      "description": "GAK gebouw aan het Stationsplein in 1985, dit gebouw is inmiddels afgebroken",
+      "startDate": "1985",
+      "endDate": "2018",
+      "temporalCoverage": "1985/2018",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.226494,
+          "longitude": 5.18071
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/b2/NL-HvsHHKAP-012315_2f528.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/fc/NL-HvsHHKAP-012315_c2158.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "Collectie Hilversum"
+        },
+        "rights": "Collectie Hilversum",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Larenseweg - Grote spoorbomen met voetgangersbrug",
+      "url": "https://hhkap.collectiebank.nl/a5qslb2xzbmoiujofncdlos53a",
+      "@id": "urn:uuid:7e398072-5f5f-8413-b460-36ffffa08ff9",
+      "description": "Larenseweg - Grote spoorbomen met voetgangersbrug",
+      "startDate": "1910",
+      "endDate": "1965",
+      "temporalCoverage": "1910/1965",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227365,
+          "longitude": 5.181487
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/f1/NL-HvsHHKAP-003467_199b7.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/af/NL-HvsHHKAP-003467_f8792.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "HHK Albertus Perk"
+        },
+        "rights": "HHK Albertus Perk",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Larenseweg - Grote spoorbomen in 1967",
+      "url": "https://hhkap.collectiebank.nl/lrgetzlkdehu4dcxubn3hiksx4",
+      "@id": "urn:uuid:bdc69c54-0cb7-865f-8558-91f00f6cfcd9",
+      "description": "De spoorwegovergang bij de Larenseweg in Hilversum, in de volksmond bekend als de Grote Spoorbomen, werd aangelegd in 1874 en definitief gesloten en afgebroken in december 2007. • Aanleg (1874). De overweg ontstond gelijktijdig met de aanleg van de Oosterspoorweg en de opening van Station Hilversum.  • Verbreding (jaren '20). Vanwege het groeiende verkeer werd de overweg bij de Larenseweg flink verbreed, waardoor de bijnaam Grote Spoorbomen ontstond (ter onderscheiding van de Kleine Spoorbomen bij de Hoge Larenseweg). • Sluiting en afbraak (december 2007). Door de grootschalige herinrichting van het stationsgebied, de aanleg van een extra perron en de bouw van de nieuwe fiets- en voetgangerstunnel onder het station werd de overweg voorgoed opgeheven en verwijderd. Het kenmerkende seinhuisje (Post T) naast de overgang werd kort daarna, begin 2008, gesloopt.",
+      "startDate": "1874",
+      "endDate": "2007",
+      "temporalCoverage": "1987/2007",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.227302,
+          "longitude": 5.181539
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/0e/NL-HvsHHKAP-003468_e2e31.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ee/NL-HvsHHKAP-003468_eda6f.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "HHK Albertus Perk"
+        },
+        "rights": "HHK Albertus Perk",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Oude Amersfoortseweg - Spoorwegovergang 02",
+      "url": "https://hhkap.collectiebank.nl/g6vaiu43at6cq7pm5ausietbwq",
+      "@id": "urn:uuid:4a985fb6-a8cb-8966-80cb-66c3890a32ce",
+      "description": "De Oude Amersfoortseweg in 1959 met spoorwegovergang met handbediening",
+      "creator": {
+        "@type": "Thing",
+        "name": "Gerard Peet"
+      },
+      "startDate": "1874",
+      "temporalCoverage": "1874",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.21944,
+          "longitude": 5.187241
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/2b/NL-HvsHHKAP-001555_b21ef.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/03/NL-HvsHHKAP-001555_3dac2.jpg",
+        "creator": {
+          "@type": "Thing",
+          "name": "Gerard Peet"
+        },
+        "provider": {
+          "@type": "Thing",
+          "name": "HHK Albertus Perk"
+        },
+        "rights": "HHK Albertus Perk",
+        "encodingFormat": "image/jpeg"
+      }
+    }
+  ],
+  "description": "Afbeeldingen rondom het spoor",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Albertus Perk"
+  },
+  "inLanguage": "nl"
+}
