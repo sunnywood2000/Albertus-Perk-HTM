@@ -28,6 +28,12 @@
       "@type": "Collection",
       "name": "Collectie Station",
       "url": "./collectie-station.json"
+    },
+    {
+      "@id": "urn:uuid:10bec629-1708-861c-9b40-b738846ee93e",
+      "@type": "Collection",
+      "name": "Collectie NSF",
+      "url": "./collectie-nsf.json"
     }
   ]
 }
