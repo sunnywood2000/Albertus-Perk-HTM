@@ -17,8 +17,8 @@
         "@type": "Place",
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 52.231923,
-          "longitude": 5.196047
+          "latitude": 52.231727,
+          "longitude": 5.190465
         }
       },
       "image": {
@@ -334,7 +334,7 @@
         "@type": "Place",
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 52.2226402,
+          "latitude": 52.226402,
           "longitude": 5.19336
         }
       },
