@@ -1,0 +1,400 @@
+{
+  "@context": "https://opencollections.org/schema/collection/2.0/context.jsonld",
+  "@id": "urn:uuid:10bec629-1708-861c-9b40-b738846ee93e",
+  "@type": "Collection",
+  "name": "Collectie NSF",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat  - Fabriek Philips (PTI)",
+      "url": "https://hhkap.collectiebank.nl/cdwtownfarl63sqen2cqsdolny",
+      "@id": "urn:uuid:27411bc1-21ae-8f6c-bc52-10bbdcdf4d19",
+      "description": "Fabriek Philips (PTI) voorheen NSF exterieur, gebouw B-B. Op de achtergrond de Larenseweg en links de Ripolin verffabriek in 1950",
+      "startDate": "1950",
+      "endDate": "1990",
+      "temporalCoverage": "1950/1990",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.231923,
+          "longitude": 5.196047
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/25/NL-HvsHHKAP-015210_582c4.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/bc/NL-HvsHHKAP-015210_c913f.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - NSF  Fabriek",
+      "url": "https://hhkap.collectiebank.nl/ksbv35rezsnoxojvz4kfkdoadi",
+      "@id": "urn:uuid:4a00dfa6-cc9a-8679-868c-15926fb988f5",
+      "description": "Fabriek van de NSF in de sneeuw in 1942",
+      "startDate": "1942",
+      "endDate": "1942",
+      "temporalCoverage": "1942/1942",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.231851,
+          "longitude": 5.191412
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/4b/NL-HvsHHKAP-015192_b9fa8.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/9e/NL-HvsHHKAP-015192_ec568.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Van de Sande Bakhuyzenstraat",
+      "url": "https://hhkap.collectiebank.nl/pwvqekvoaiku5un4cm55wglqny",
+      "@id": "urn:uuid:641f2f55-ac8d-82d3-9b28-e567fae69b62",
+      "description": "Demonstratie van de NSF brandweer bij de Lorentzvijver in 1943",
+      "startDate": "1943",
+      "endDate": "1943",
+      "temporalCoverage": "1943/1943",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.228473,
+          "longitude": 5.196015
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/00/NL-HvsHHKAP-015195_0fafd.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/06/NL-HvsHHKAP-015195_6e404.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - Slopen geschutstoren op NSF-terrein",
+      "url": "https://hhkap.collectiebank.nl/zb5syjwurcibp5jpxrrjbtjl7m",
+      "@id": "urn:uuid:f8de4760-f7e0-84ca-928f-e4538f3a8c67",
+      "description": "Slopen van de geschutstoren op het NSF-terrein, na de bevrijding in 1945",
+      "startDate": "1941",
+      "endDate": "1945",
+      "temporalCoverage": "1941/1945",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.232261,
+          "longitude": 5.192242
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/90/NL-HvsHHKAP-015199_09934.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/b3/NL-HvsHHKAP-015199_301f9.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat - Schilders op de gasfabriek",
+      "url": "https://hhkap.collectiebank.nl/uhqstckgsv43bpug6cedrnyn7a",
+      "@id": "urn:uuid:65f72661-93ee-876d-898d-957bdd56474c",
+      "description": "De heer Heij en collega´s tijdens een pauze bij het schilderen boven op de gashouder van de gasfabriek, met zicht op Jan van der Heijdenstraat en de Lorentzweg in 1933",
+      "startDate": "1933",
+      "endDate": "1933",
+      "temporalCoverage": "1933/1933",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.225637,
+          "longitude": 5.192135
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/da/NL-HvsHHKAP-015151_abfd8.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/22/NL-HvsHHKAP-015151_266dc.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat - Auto-ongeluk",
+      "url": "https://hhkap.collectiebank.nl/ont4fxioppeptszruslqadkldq",
+      "@id": "urn:uuid:9b40a300-2428-841b-8457-51263cbc73df",
+      "description": "Auto-ongeluk op de Jan van der Heijdenstraat, hoek Larenseweg in 1939",
+      "startDate": "1939",
+      "endDate": "1939",
+      "temporalCoverage": "1939/1939",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.23266,
+          "longitude": 5.190512
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ae/NL-HvsHHKAP-015158_e8a59.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/f8/NL-HvsHHKAP-015158_85473.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - Duitse militairen",
+      "url": "https://hhkap.collectiebank.nl/3tdvp3ieuahotcjprsqdwbg4di",
+      "@id": "urn:uuid:e0937585-a9f0-8728-a25a-de0ffb6d5496",
+      "description": "Duitse militairen bezoeken de NSF na het opblazen van de zendinstallatie en zendmasten door de Nederlandse strijdkrachten in mei 1940",
+      "startDate": "1940",
+      "endDate": "1940",
+      "temporalCoverage": "1940/1940",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.232042,
+          "longitude": 5.191486
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/5d/NL-HvsHHKAP-015165_d299f.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/76/NL-HvsHHKAP-015165_65529.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat - NSF mast opgeblazen",
+      "url": "https://hhkap.collectiebank.nl/2rfel7woc54syvtq3kyddod34u",
+      "@id": "urn:uuid:1e71f6b5-459e-85c6-85cc-0de8268547ab",
+      "description": "Resten van een van de opgeblazen zendmasten op het NSF-terrein in mei 1940",
+      "startDate": "1940",
+      "endDate": "1940",
+      "temporalCoverage": "1940/1940",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.23216,
+          "longitude": 5.192094
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/ab/NL-HvsHHKAP-015171_b4a7d.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/89/NL-HvsHHKAP-015171_9fb2b.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - NSF zender verwoest",
+      "url": "https://hhkap.collectiebank.nl/csgtmzakhmxxf4thn3klvhghqq",
+      "@id": "urn:uuid:e42ffbae-923e-86dd-b1c9-fe642f81bb21",
+      "description": "Verwoesting van de radiozender op het NSF-terrein in mei 1940",
+      "startDate": "1940",
+      "endDate": "1940",
+      "temporalCoverage": "1940/1940",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.232243,
+          "longitude": 5.192674
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/86/NL-HvsHHKAP-015180_6bbf1.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/69/NL-HvsHHKAP-015180_93f52.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - NSF De 'zingende toren'",
+      "url": "https://hhkap.collectiebank.nl/iv5x6bzjfzf6t2zub24ejnwdia",
+      "@id": "urn:uuid:617b6316-2c40-8397-8dad-7d48e9b6dad7",
+      "description": "De 'zingende toren' aan de voorzijde van het NSF terrein Jan van der Heijdenstraat, met de daarin aangebrachte neonreclame.",
+      "startDate": "1930",
+      "endDate": "1940",
+      "temporalCoverage": "1930/1940",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.231651,
+          "longitude": 5.191213
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/f5/NL-HvsHHKAP-015142_5d1b2.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/d9/NL-HvsHHKAP-015142_93807.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat - richting Oosterengweg",
+      "url": "https://hhkap.collectiebank.nl/nlnvyz2stohhgfpe2tryyswowm",
+      "@id": "urn:uuid:7e505cdf-ef0b-8f0d-9ec4-187d6ce71c88",
+      "description": "Jan van der Heijdenstraat. Gezien in de richting van de Oosterengweg",
+      "startDate": "1930",
+      "temporalCoverage": "1930",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.224833,
+          "longitude": 5.192906
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/e7/NL-HvsHHKAP-015146_7d35b.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/29/NL-HvsHHKAP-015146_94a0a.jpg",
+        "provider": {
+          "@type": "Thing",
+          "name": "SAGV"
+        },
+        "rights": "SAGV",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 157-187 - 13e gemeentelijke woningbouw,",
+      "url": "https://hhkap.collectiebank.nl/5bpj34huktrq7h4nljgk72umpa",
+      "@id": "urn:uuid:f0204ab8-284e-8ec4-9ab6-ac5ab1a5edd6",
+      "description": "Jan van der Heijdenstraat  huisnummers 157, 159, 161, 163, 165, 167, 169, 171, 173, 175, 177, 179, 181, 183, 185, 187in 1929. De 13e gemeentelijke woningbouw, vanaf de Lorentzweg naar de Minckelersstraat. Van architect Dudok",
+      "startDate": "1929",
+      "temporalCoverage": "1929",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.2226402,
+          "longitude": 5.19336
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/5e/NL-HvsHHKAP-015038_e4174.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/61/NL-HvsHHKAP-015038_1fe92.jpg",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - Einde diensttijd",
+      "url": "https://hhkap.collectiebank.nl/dcsrdkmmu7gdob2o5f6l5ks7oe",
+      "@id": "urn:uuid:8abcdf20-232f-8014-ad6b-145d1eddf2a5",
+      "description": "De arbeiders verlaten het fabrieksterrein NSF aan de Jan van der Heijdenstraat. Op de achtergrond de voet van de zendmast.",
+      "startDate": "1930",
+      "endDate": "1930",
+      "temporalCoverage": "1930/1930",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.2321,
+          "longitude": 5.190836
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/76/NL-HvsHHKAP-015041_6b3e1.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/0b/NL-HvsHHKAP-015041_b97ad.jpg",
+        "encodingFormat": "image/jpeg"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jan van der Heijdenstraat 04 - Nieuwbouw NSF fabriek",
+      "url": "https://hhkap.collectiebank.nl/c6qzrn65flfkfdtqhmrlff7uye",
+      "@id": "urn:uuid:98b48b5b-a9ae-8c6f-9242-23f502e65657",
+      "description": "Jan van der Heijdenstraat. De nieuwe hallen van de NSF zijn in aanbouw",
+      "contentLocation": {
+        "@type": "Place",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.232373,
+          "longitude": 5.19285
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "contentUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/76/NL-HvsHHKAP-015034_649d8.jpg",
+        "thumbnailUrl": "https://hhkap.collectiebank.nl/portaal/pcache/10028/2c/NL-HvsHHKAP-015034_cba5d.jpg",
+        "encodingFormat": "image/jpeg"
+      }
+    }
+  ],
+  "description": "Afbeeldingen rondom het spoor",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Albertus Perk"
+  },
+  "inLanguage": "nl"
+}
