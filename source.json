@@ -22,6 +22,10 @@
     {
       "id": "hhkapv4",
       "manifest": "./collectie-station.json"
+    },
+    {
+      "id": "hhkapv5",
+      "manifest": "./collectie-nsf.jsonld"
     }
   ]
 }
